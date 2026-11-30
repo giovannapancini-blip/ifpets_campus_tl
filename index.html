@@ -1,11 +1,275 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório / Documento Interativo</title>
+  <style>
+    /* Estilos Gerais */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial;
+    }
+
+    body {
+      color: #0a0a0a;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Cabeçalho e Menu Navegação */
+    header {
+      background-color: #e974cf;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 10px;
+    }
+
+    nav button {
+      background-color: transparent;
+      color: #cbd5e1;
+      border: none;
+      padding: 8px 16px;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav button:hover {
+      background-color: #faf9fa;
+      color: #fff;
+    }
+
+    /* Botão selecionado no menu */
+    nav button.active {
+      background-color: #ec38bf;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    /* Conteúdo Principal */
+    main {
+      flex: 1;
+      max-width: 900px;
+      width: 100%;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 8px;
+    }
+
+    /* Seções (Páginas) */
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #0b0b0b;
+      padding-bottom: 0.5rem;
+    }
+
+    p {
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+
+    li {
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+  </style>
+
+
+  <!-- Menu de Navegação -->
+  <header>
+    <h1>IFpet</h1>
+    <nav>
+      <ul>
+        <li><button class="nav-btn active" onclick="showSection('projeto')">Projeto</button></li>
+        <li><button class="nav-btn" onclick="showSection('gatos')">Gatos</button></li>
+        <li><button class="nav-btn" onclick="showSection('cachorros')">Cachorros</button></li>
+        <li><button class="nav-btn" onclick="showSection('contatos')">Contatos</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo Central -->
+  <main>
+
+    <!-- Seção 1: projeto -->
+    <section id="projeto" class="section active">
+
+      <div style= display:flex; align-items: center; gap: 15px;>
+        <div>
+          <h1><b>IFpet: Amor que transforma</b></h1>
+         <br>
+         <br>
+          <p>Essa página tem como objetivo de encontrar casas para os
+            animaizinhos do IFMS campus Três Lagoas.</p>
+          <p>Todos os animais querem um lar com muito amor, carinho, muitos petiscos e colinhos confortaveis.</p>
+        </div>
+        <img src="https://i.ibb.co/XxgHGNr5/Whats-App-Image-2026-09-24-at-21-41-50.jpg" alt="foto da logo" width="400" >
+      </div>
+<br>
+    </section>
+
+    <!-- Seção 2: gatos -->
+    <section id="gatos" class="section">
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div>
+          <p>Os três convivem muito bem, então eu diria que se darão bem em casas que já tem gatos.
+          Só adotem esses três se quiserem muito carinho, amor e dengo na sua vida! Um amor que não cobra nada em troca!</p>
+          <br>
+          <br>
+          <h2><b>Esse é o Milk</b></h2>
+          <p>Tem estimadamente 3 anos, ele é macho </p>
+          <p>Ele já está castrado, não é microchipado e é vacinado</p>
+         <p>O Milk é um neném crescido e muito forte.
+          Não se acanha em chegar em qualquer pessoa e já se esfregar nas pernas, ele faz muitas amizades assim.
+          Ele é muito dengoso, ama carinho e retribui com muito amor dando cabeçadinhas nas nossas pernas, deixando seu cheirinho e pelos em nós hehe.
+          Ele ama intensamente, não tem como não se apaixonar por esse frajolinha sapeca. </p>
+        </div>
+        <img src="https://i.ibb.co/MyDRq9m2/Whats-App-Image-2026-10-29-at-11-32-25.jpg" alt="foto do milk" width="250">
+
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div>
+          <h2><b>Esse é o Titânio</b></h2>
+          <p>Tem estimadamente 3 anos, ele é macho</p>
+          <p>Ele já está castrado, ele não é microchipado e nem vacinado </p>
+          <P>O Titânio é aventureiro e super ativo, ele gosta de carinho, mas logo já está de olho onde poderá escalar e
+            em alguma caixa para entrar hehe, ele ama caixas de papelão. As salas são parques de diversão para ele.
+            Muito esperto, não perde um sachê! Ele está se recuperando de um procedimento urinário e está muito mais
+            saudável agora.
+            Gatos machos podem ter problemas urinários no decorrer da vida, então cuidamos dele com todo o cuidado e
+            amor, vida longa ao Titânio!
+            Quando pego o Titânio no colo ele se segura e abraça firme, um abraço quentinho no meio do dia.</P>
+        </div>
+        <img src="https://i.ibb.co/gb4m4kVX/Whats-App-Image-2026-10-29-at-11-32-25.jpg" alt="foto do titanio"
+          width="250">
+      </div>
+
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div>
+          <h2><b>Esse é o Faísca</b></h2>
+          <p>Ele já é um gato idoso, macho. </p>
+          <p>Ele está castrado, vacinado e microchipado</p>
+          <p>O Faísca é muitooo dengoso, preguiçoso e espertinho.
+            Quando está lá fora e a porta está fechada, entra pela janela da sala do núcleo, pede para abrirmos a porta para ele se aconchegar no ponto eletrônico sem precisar dar a volta no bloco.
+            Ele pega um atalho. Muita preguiça e esperteza! Ele ama um colo, ama mesmo, ele é muito carinhoso! Deita no nosso colo e esconde o rostinho para ter mais sossego.
+            Fuça até achar um cantinho pra encaixar a cabeça e dormir. E como ama dormir! Você pode se mexer que nada abala seu soninho.
+            Os lugares preferidos dele são os sofás e a mesa do ponto eletrônico que fica próximo à sala dos diretores.
+            Ele ama deitar em cima do computador e se esquentar, passa hoooras lá. Faísca é nosso gato mais sossegado.</p>
+          </div>
+        <img src="https://i.ibb.co/gG42x8Y/Whats-App-Image-2026-10-29-at-11-32-26.jpg5" alt="foto do faisca"
+          width="250">
+
+      </div>
+    </section>
+
+
+    <!-- Seção 3: cachorros -->
+    <section id="cachorros" class="section">
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div>
+          <h2><b>Esse é o Bob</b></h2>
+          <p>Ele é um cachorro jovem-adulto, de porte médio, macho</p>
+          <p>Ele está castrado</p>
+          <p>Bob é um cachorro extremamente brincalhão  e animado, ele tem muita enrgia para gastar e tem um sorriso encantador.
+          Ele gosta de locais super arejados onde possa correr bastante e brincar.
+          Gosta muito de carinho, gosta de dormir no tapete da porta e nas cadeiras, é companheiro e amigavel com todos menos com os gatos,
+         ele não gosta de gatos.</p>
+        </div>
+        <img src="https://i.ibb.co/FLBhqCvn/Whats-App-Image-2026-10-29-at-20-09-21.jpg" alt="foto do bob" width="400"> </div>
+        <br>
+        <br>
+   
+    </section>
+
+
+    <!-- Seção 4: contatos -->
+    <section id="contatos" class="section">
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <div>
+          <h2><b>Contatos</b></h2>
+          <p>(67) 99292-4361</p>
+            <p>(67) 99262-5186</p>
+           <br>
+           <br>
+        </div>
+        <img src="https://dssbxqcdmlqnkppmjwup.supabase.co/storage/v1/object/public/imagempp/Captura%20de%20tela%202026-11-27%20185509.png" alt="foto em grupo" width="420">
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Script para alternar entre as seções -->
+  <script>
+    function showSection(sectionId) {
+      // Oculta todas as seções
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => {
+        section.classList.remove('active');
+      });
+
+      // Remove a classe 'active' de todos os botões
+      const buttons = document.querySelectorAll('.nav-btn');
+      buttons.forEach(button => {
+        button.classList.remove('active');
+      });
+
+      // Exibe a seção clicada
+      const activeSection = document.getElementById(sectionId);
+      if (activeSection) {
+        activeSection.classList.add('active');
+      }
+
+      // Marca o botão atual como ativo
+      event.currentTarget.classList.add('active');
+    }
+  </script>
 </body>
+</head>
 </html>
