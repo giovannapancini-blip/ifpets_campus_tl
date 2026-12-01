@@ -5,8 +5,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Relatório / Documento Interativo</title>
+  <div class="container">
   <style>
     /* Estilos Gerais */
+    .container {
+      width: 1700px;
+      height: 1000px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        width: 900px;
+        height: 600px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .container {
+        width: 400px;
+        height: 100px;
+      }
+    }
     * {
       box-sizing: border-box;
       margin: 0;
@@ -244,6 +263,8 @@
           <p>(67) 99292-4361</p>
           <p>(67) 99262-5186</p>
           <br>
+          <h2><b>Instagram</b></h2>
+          <p>@ifpets_campustl</p>
           <br>
           <h2><b>Endereço:</b></h2>
           <p>R. Ângelo Melão, 790 - Jardim das Paineiras, Três Lagoas - MS, 79641-162</p>
@@ -283,6 +304,7 @@
       event.currentTarget.classList.add('active');
     }
   </script>
+  
   </body>
 </head>
 
